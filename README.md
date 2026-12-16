@@ -37,6 +37,19 @@ Developed as part of the **Operating Systems** subject of the Computer Engineeri
 
 ## Compilation
 
+Clone the repository:
+```bash
+git clone https://github.com/Perkins0001/License-Management-Server/
+cd License-Management-Server
+```
+Compile the project:
+```bash
+make all
+```
+This generates the `logger`, `cliente` and `servidor` executables in the project directory.
+
+Alternatively, you can compile it manually:
+
 Compile the server:
 
 ```bash
@@ -48,8 +61,13 @@ Compile the logger:
 ```bash
 gcc logger.c -o logger -Wall
 ```
+Compile the client:
 
-Both executables must be located in the same directory, since the server launches the logger using `./logger`.
+```bash
+gcc cliente.c -o cliente -Wall
+```
+
+Executables must be located in the same directory, since the server launches the logger using `./logger`.
 
 ## Usage
 
@@ -136,4 +154,4 @@ If the server terminates unexpectedly, IPC resources may need to be inspected an
 
 ---
 
-**Developed in C as an Operating Systems project, exploring process management, IPC mechanisms, synchronization and Unix system calls.**
+**Developed in C as an Operating Systems project, exploring process management, IPC mechanisms, synchronization and Unix system calls for the computer engineering degree**
